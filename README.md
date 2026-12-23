@@ -1,6 +1,8 @@
 # Éclosion — application web personnelle
 
-Version conçue pour un écran de téléphone, sans abonnement et avec des données locales.
+Version V3, basée sur la V2 bleu et corail, conçue uniquement pour un écran de téléphone. Ajoute les projets, deux nouveaux exercices de pause et les messages non envoyés. Les affirmations restent accessibles depuis l’accueil ; la bibliothèque audio est retirée.
+
+La V3 conserve la clé de stockage de la V2. Une mise à jour au même URL GitHub Pages et dans le même navigateur conserve les anciennes données. Fais d’abord une sauvegarde JSON dans Réglages : changer d’adresse, de navigateur ou effacer les données du site peut entraîner une perte des données.
 
 ## Publier gratuitement sur GitHub Pages
 
